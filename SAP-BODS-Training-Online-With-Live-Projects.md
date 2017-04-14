@@ -20,7 +20,7 @@ Small Batches 1to5
 Flexible Payments 
 Job Support ~Placement Assistance 
 
-**About TekSlate **
+****About TekSlate ****
 
 TekSlate is the largest provider of high quality online training courses. It is conceptualized and initiated by several multidisciplinary and ingenious software technocrats having a combined experience of more than 10 yrs in the industry. Some of our popular courses are Pentaho, SAP, Cassandra, DataScience, SAS, Salesforce, Node.js, MongoDB, Puppet, Angular JS, DevOps, OpenStack and AWS Training,etc
 
